@@ -23,17 +23,16 @@ If you need ssh authentication make sure your agent is running then start it:
 macdrop start
 ```
 
-Create a new project
+Create a new project or checkout an existing one and cd into it:
 ```sh
 mkdir -p "$HOME/Projects/MyTestDrupal" && cd "$HOME/Projects/MyTestDrupal"
 ```
 
-Start lakedrop
+Start lakedrop:
 ```sh
 macdrop l3d
 ```
-
-Select LakeDrops Drupal 10 Template (3) and the default for everything else.
+If its a new project select LakeDrops Drupal 10 Template (3) and the default for everything else.
 
 Optional. Run d4d containers on arch=arm64
 ```sh
