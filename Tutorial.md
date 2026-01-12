@@ -12,26 +12,31 @@ Install Macdrop
 sudo curl -o /usr/local/bin/macdrop https://raw.githubusercontent.com/0xF1o/macdrop/refs/heads/main/macdrop.py && sudo chmod +x /usr/local/bin/macdrop
 ```
 
-Make sure your ssh agent is running then start it:
-```sh
-macdrop start
-```
-
 Make sure you have a Projects folder
 ```sh
 mkdir -p "$HOME/Projects" && cd "$HOME/Projects"
 ```
-## Usage
-Checkout a project in your `Projects` folder
+If you need ssh authentication make sure your agent is running then start it:
 ```sh
-git clone git@git.example.com:proj/proj.git
-cd proj
+macdrop start
+```
+
+## Usage
+Create a new project
+```sh
+mkdir -p "$HOME/Projects/MyTestDrupal" && cd "$HOME/Projects/MyTestDrupal"
 ```
 
 Start lakedrop
 ```sh
 macdrop l3d
 ```
+
+```
+TODO
+```
+
+
 Optional. Run d4d containers on arch=arm64
 ```sh
 curl -o docker-compose.override.yml https://raw.githubusercontent.com/0xF1o/macdrop/refs/heads/main/d4d.override.arm64.yml
