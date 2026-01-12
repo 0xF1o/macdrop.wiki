@@ -22,7 +22,7 @@ Make sure you have a Projects folder
 mkdir -p "$HOME/Projects" && cd "$HOME/Projects"
 ```
 ## Usage
-Checkout a project
+Checkout a project in your `Projects` folder
 ```sh
 git clone git@git.example.com:proj/proj.git
 cd proj
