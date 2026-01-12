@@ -14,14 +14,15 @@ sudo curl -o /usr/local/bin/macdrop https://raw.githubusercontent.com/0xF1o/macd
 
 Make sure you have a Projects folder
 ```sh
-mkdir -p "$HOME/Projects" && cd "$HOME/Projects"
+mkdir -p "$HOME/Projects"
 ```
+
+## Usage
 If you need ssh authentication make sure your agent is running then start it:
 ```sh
 macdrop start
 ```
 
-## Usage
 Create a new project
 ```sh
 mkdir -p "$HOME/Projects/MyTestDrupal" && cd "$HOME/Projects/MyTestDrupal"
@@ -32,10 +33,7 @@ Start lakedrop
 macdrop l3d
 ```
 
-```
-TODO
-```
-
+Select LakeDrops Drupal 10 Template (3) and the default for everything else.
 
 Optional. Run d4d containers on arch=arm64
 ```sh
