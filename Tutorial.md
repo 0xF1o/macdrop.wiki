@@ -34,19 +34,25 @@ macdrop l3d
 ```
 If its a new project select LakeDrops Drupal 10 Template (3) and the default for everything else.
 
-Optional. Run d4d containers on arch=arm64
-```sh
-curl -o docker-compose.override.yml https://raw.githubusercontent.com/0xF1o/macdrop/refs/heads/main/d4d.override.arm64.yml
-```
-Run composer
+Run composer:
 ```sh
 composer install -n
 ```
 Composer should start traefik if not use your mcgyver skills and glue it together.
 
-Start drupal4docker
+Optional. Run d4d containers on arch=arm64
+```sh
+curl -o docker-compose.override.yml https://raw.githubusercontent.com/0xF1o/macdrop/refs/heads/main/d4d.override.arm64.yml
+```
+
+Start drupal:
 ```sh
 a d4d up
+```
+
+Start drupal4docker
+```sh
+drush status
 ```
 
 Add a dns record to your `/etc/hosts` and open your browser.
