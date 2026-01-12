@@ -50,6 +50,8 @@ Start drupal4docker
 a d4d up
 ```
 
+Add a dns record to your `/etc/hosts` and open your browser.
+
 # Cleanup
 ```sh
 a d4d down
