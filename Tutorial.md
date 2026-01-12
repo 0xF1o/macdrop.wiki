@@ -1,1 +1,55 @@
-Welcome to the macdrop wiki!
+## Setup
+
+Install rosetta
+```sh
+softwareupdate --install-rosetta
+```
+
+Install apple/container - https://github.com/apple/container/releases (or use brew)
+
+Install Macdrop
+```sh
+sudo curl -o /usr/local/bin/macdrop https://raw.githubusercontent.com/0xF1o/macdrop/refs/heads/main/macdrop.py && sudo chmod +x /usr/local/bin/macdrop
+```
+
+Make sure your ssh agent is running then start it:
+```sh
+macdrop start
+```
+
+Make sure you have a Projects folder
+```sh
+mkdir -p "$HOME/Projects" && cd "$HOME/Projects"
+```
+## Usage
+Checkout a project
+```sh
+git clone git@git.example.com:proj/proj.git
+cd proj
+```
+
+Start lakedrop
+```sh
+macdrop l3d
+```
+Optional. Run d4d containers on arch=arm64
+```sh
+curl -o docker-compose.override.yml https://raw.githubusercontent.com/0xF1o/macdrop/refs/heads/main/d4d.override.arm64.yml
+```
+Run composer
+```sh
+composer install -n
+```
+Composer should start traefik if not use your mcgyver skills and glue it together.
+
+Start drupal4docker
+```sh
+a d4d up
+```
+
+# Cleanup
+```sh
+a d4d down
+exit
+macdrop stop
+```
